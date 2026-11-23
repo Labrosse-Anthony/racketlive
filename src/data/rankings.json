@@ -1,11 +1,11 @@
 {
-  "misAJour": "2026-11-22T14:00:50.502Z",
+  "misAJour": "2026-11-23T17:21:12.484Z",
   "atp": [
     {
       "id": 24008,
       "nom": "Alexander Zverev",
       "pays": "DE",
-      "points": 9320,
+      "points": 10350,
       "evolution": null
     },
     {
@@ -19,21 +19,28 @@
       "id": 68074,
       "nom": "Carlos Alcaraz",
       "pays": "ES",
-      "points": 6100,
+      "points": 7600,
       "evolution": null
     },
     {
       "id": 87562,
       "nom": "Ben Shelton",
       "pays": "US",
-      "points": 5170,
+      "points": 5570,
       "evolution": null
     },
     {
       "id": 22807,
       "nom": "Daniil Medvedev",
       "pays": "RU",
-      "points": 3820,
+      "points": 4220,
+      "evolution": null
+    },
+    {
+      "id": 83135,
+      "nom": "Arthur Fils",
+      "pays": "FR",
+      "points": 3825,
       "evolution": null
     },
     {
@@ -44,17 +51,10 @@
       "evolution": null
     },
     {
-      "id": 83135,
-      "nom": "Arthur Fils",
-      "pays": "FR",
-      "points": 3625,
-      "evolution": null
-    },
-    {
       "id": 29939,
       "nom": "Frances Tiafoe",
       "pays": "US",
-      "points": 3390,
+      "points": 3590,
       "evolution": null
     },
     {
@@ -387,13 +387,6 @@
       "evolution": null
     },
     {
-      "id": 80391,
-      "nom": "Adolfo Daniel Vallejo",
-      "pays": "PY",
-      "points": 959,
-      "evolution": null
-    },
-    {
       "id": 83795,
       "nom": "Jaime Faria",
       "pays": "PT",
@@ -426,6 +419,13 @@
       "nom": "Adrian Mannarino",
       "pays": "FR",
       "points": 898,
+      "evolution": null
+    },
+    {
+      "id": 80391,
+      "nom": "Adolfo Daniel Vallejo",
+      "pays": "PY",
+      "points": 897,
       "evolution": null
     },
     {
@@ -534,13 +534,6 @@
       "evolution": null
     },
     {
-      "id": 11517,
-      "nom": "James Duckworth",
-      "pays": "AU",
-      "points": 772,
-      "evolution": null
-    },
-    {
       "id": 73620,
       "nom": "Zachary Svajda",
       "pays": "US",
@@ -576,6 +569,27 @@
       "evolution": null
     },
     {
+      "id": 79068,
+      "nom": "Toby Samuel",
+      "pays": "GB",
+      "points": 722,
+      "evolution": null
+    },
+    {
+      "id": 11517,
+      "nom": "James Duckworth",
+      "pays": "AU",
+      "points": 707,
+      "evolution": null
+    },
+    {
+      "id": 14716,
+      "nom": "Nikoloz Basilashvili",
+      "pays": "GE",
+      "points": 696,
+      "evolution": null
+    },
+    {
       "id": 39152,
       "nom": "Aleksandar Kovacevic",
       "pays": "US",
@@ -590,17 +604,24 @@
       "evolution": null
     },
     {
-      "id": 14716,
-      "nom": "Nikoloz Basilashvili",
-      "pays": "GE",
+      "id": 65904,
+      "nom": "Kyrian Jacquet",
+      "pays": "FR",
       "points": 688,
       "evolution": null
     },
     {
-      "id": 65904,
-      "nom": "Kyrian Jacquet",
-      "pays": "FR",
+      "id": 36858,
+      "nom": "Thiago Seyboth Wild",
+      "pays": "BR",
       "points": 680,
+      "evolution": null
+    },
+    {
+      "id": 85899,
+      "nom": "Dino Prizmic",
+      "pays": "HR",
+      "points": 679,
       "evolution": null
     },
     {
@@ -611,20 +632,6 @@
       "evolution": null
     },
     {
-      "id": 12653,
-      "nom": "Marco Trungelliti",
-      "pays": "AR",
-      "points": 670,
-      "evolution": null
-    },
-    {
-      "id": 85899,
-      "nom": "Dino Prizmic",
-      "pays": "HR",
-      "points": 663,
-      "evolution": null
-    },
-    {
       "id": 13447,
       "nom": "Damir Dzumhur",
       "pays": "BA",
@@ -632,17 +639,17 @@
       "evolution": null
     },
     {
+      "id": 12653,
+      "nom": "Marco Trungelliti",
+      "pays": "AR",
+      "points": 660,
+      "evolution": null
+    },
+    {
       "id": 28899,
       "nom": "Benjamin Bonzi",
       "pays": "FR",
       "points": 657,
-      "evolution": null
-    },
-    {
-      "id": 79068,
-      "nom": "Toby Samuel",
-      "pays": "GB",
-      "points": 647,
       "evolution": null
     },
     {
@@ -667,10 +674,17 @@
       "evolution": null
     },
     {
+      "id": 55252,
+      "nom": "Otto Virtanen",
+      "pays": "FI",
+      "points": 634,
+      "evolution": null
+    },
+    {
       "id": 47021,
       "nom": "Zsombor Piros",
       "pays": "HU",
-      "points": 620,
+      "points": 624,
       "evolution": null
     },
     {
@@ -685,20 +699,6 @@
       "nom": "Michael Zheng",
       "pays": "US",
       "points": 616,
-      "evolution": null
-    },
-    {
-      "id": 6101,
-      "nom": "Marin Cilic",
-      "pays": "HR",
-      "points": 613,
-      "evolution": null
-    },
-    {
-      "id": 64891,
-      "nom": "Alexander Shevchenko",
-      "pays": "KZ",
-      "points": 609,
       "evolution": null
     }
   ],
@@ -784,7 +784,7 @@
       "id": 43323,
       "nom": "Maja Chwalinska",
       "pays": "PL",
-      "points": 3016,
+      "points": 3004,
       "evolution": null
     },
     {
@@ -949,17 +949,17 @@
       "evolution": null
     },
     {
-      "id": 63749,
-      "nom": "Talia Gibson",
-      "pays": "AU",
-      "points": 1342,
-      "evolution": null
-    },
-    {
       "id": 53793,
       "nom": "Peyton Stearns",
       "pays": "US",
       "points": 1316,
+      "evolution": null
+    },
+    {
+      "id": 63749,
+      "nom": "Talia Gibson",
+      "pays": "AU",
+      "points": 1296,
       "evolution": null
     },
     {
@@ -1026,17 +1026,17 @@
       "evolution": null
     },
     {
-      "id": 18427,
-      "nom": "Kimberly Birrell",
-      "pays": "AU",
-      "points": 1146,
-      "evolution": null
-    },
-    {
       "id": 17501,
       "nom": "Katerina Siniakova",
       "pays": "CZ",
       "points": 1143,
+      "evolution": null
+    },
+    {
+      "id": 18427,
+      "nom": "Kimberly Birrell",
+      "pays": "AU",
+      "points": 1137,
       "evolution": null
     },
     {
@@ -1131,13 +1131,6 @@
       "evolution": null
     },
     {
-      "id": 66626,
-      "nom": "Lanlana Tararudee",
-      "pays": "TH",
-      "points": 1012,
-      "evolution": null
-    },
-    {
       "id": 49991,
       "nom": "Zeynep Sonmez",
       "pays": "TR",
@@ -1145,16 +1138,16 @@
       "evolution": null
     },
     {
-      "id": 13706,
-      "nom": "Mayar Sherif",
-      "pays": "EG",
-      "points": 1006,
-      "evolution": null
-    },
-    {
       "id": 12390,
       "nom": "Yulia Putintseva",
       "pays": "KZ",
+      "points": 1000,
+      "evolution": null
+    },
+    {
+      "id": 66626,
+      "nom": "Lanlana Tararudee",
+      "pays": "TH",
       "points": 1000,
       "evolution": null
     },
@@ -1187,10 +1180,10 @@
       "evolution": null
     },
     {
-      "id": 51696,
-      "nom": "Oleksandra Oliynykova",
-      "pays": "UA",
-      "points": 957,
+      "id": 13706,
+      "nom": "Mayar Sherif",
+      "pays": "EG",
+      "points": 959,
       "evolution": null
     },
     {
@@ -1201,17 +1194,17 @@
       "evolution": null
     },
     {
-      "id": 60792,
-      "nom": "Maria Timofeeva",
-      "pays": "UZ",
-      "points": 952,
-      "evolution": null
-    },
-    {
       "id": 77673,
       "nom": "Kaitlin Quevedo",
       "pays": "ES",
       "points": 937,
+      "evolution": null
+    },
+    {
+      "id": 60792,
+      "nom": "Maria Timofeeva",
+      "pays": "UZ",
+      "points": 932,
       "evolution": null
     },
     {
@@ -1254,6 +1247,13 @@
       "nom": "Alina Korneeva",
       "pays": "RU",
       "points": 895,
+      "evolution": null
+    },
+    {
+      "id": 51696,
+      "nom": "Oleksandra Oliynykova",
+      "pays": "UA",
+      "points": 886,
       "evolution": null
     },
     {
@@ -1327,13 +1327,6 @@
       "evolution": null
     },
     {
-      "id": 11959,
-      "nom": "Leolia Jeanjean",
-      "pays": "FR",
-      "points": 841,
-      "evolution": null
-    },
-    {
       "id": 12842,
       "nom": "Aliaksandra Sasnovich",
       "pays": "BY",
@@ -1383,13 +1376,6 @@
       "evolution": null
     },
     {
-      "id": 4263,
-      "nom": "Shuai Zhang",
-      "pays": "CN",
-      "points": 802,
-      "evolution": null
-    },
-    {
       "id": 16664,
       "nom": "Fiona Ferro",
       "pays": "FR",
@@ -1397,10 +1383,24 @@
       "evolution": null
     },
     {
+      "id": 4263,
+      "nom": "Shuai Zhang",
+      "pays": "CN",
+      "points": 792,
+      "evolution": null
+    },
+    {
       "id": 38210,
       "nom": "Francesca Jones",
       "pays": "GB",
       "points": 778,
+      "evolution": null
+    },
+    {
+      "id": 34747,
+      "nom": "Anna Blinkova",
+      "pays": "FR",
+      "points": 776,
       "evolution": null
     }
   ]
