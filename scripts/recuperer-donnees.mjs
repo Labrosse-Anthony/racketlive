@@ -448,7 +448,10 @@ async function principal() {
     } catch (erreur) {
       if (erreur instanceof ErreurQuota) {
         console.error(`\n${erreur.message}`)
-        process.exitCode = 1 // l'étape est marquée en échec (utile pour GitHub Actions)
+        // Le quota atteint n'est pas une panne : on garde ce qui a été téléchargé.
+        // L'étape reste verte pour que la conversion et l'enregistrement se fassent
+        // quand même. « ::warning:: » affiche un avertissement jaune dans GitHub Actions.
+        console.log('::warning::Quota de l\'API atteint : données partielles enregistrées, la suite sera récupérée au prochain lancement.')
         break
       }
       // Une erreur sur un endpoint ne doit pas arrêter les autres
