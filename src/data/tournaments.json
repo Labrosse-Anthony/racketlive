@@ -1265,6 +1265,17 @@
     "fin": "2027-01-10"
   },
   {
+    "id": 22341,
+    "nom": "Brisbane International",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "dur",
+    "pays": "AU",
+    "ville": "Brisbane",
+    "debut": "2027-01-04",
+    "fin": "2027-01-10"
+  },
+  {
     "id": 17471,
     "nom": "Brisbane International",
     "circuit": "wta",
@@ -1274,6 +1285,28 @@
     "ville": "Brisbane",
     "debut": "2027-01-04",
     "fin": "2027-01-10"
+  },
+  {
+    "id": 22342,
+    "nom": "Hong Kong Tennis Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "dur",
+    "pays": "CN",
+    "ville": "Hong Kong",
+    "debut": "2027-01-04",
+    "fin": "2027-01-10"
+  },
+  {
+    "id": 22343,
+    "nom": "Adelaide International",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "dur",
+    "pays": "AU",
+    "ville": "Adelaide",
+    "debut": "2027-01-11",
+    "fin": "2027-01-17"
   },
   {
     "id": 17473,
@@ -1287,6 +1320,17 @@
     "fin": "2027-01-17"
   },
   {
+    "id": 22344,
+    "nom": "ASB Classic",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "dur",
+    "pays": "NZ",
+    "ville": "Auckland",
+    "debut": "2027-01-11",
+    "fin": "2027-01-17"
+  },
+  {
     "id": 17474,
     "nom": "Hobart International",
     "circuit": "wta",
@@ -1296,6 +1340,17 @@
     "ville": "Hobart",
     "debut": "2027-01-11",
     "fin": "2027-01-17"
+  },
+  {
+    "id": 22345,
+    "nom": "Australian Open",
+    "circuit": "grand-chelem",
+    "categorie": null,
+    "surface": "dur",
+    "pays": "AU",
+    "ville": "Melbourne",
+    "debut": "2027-01-18",
+    "fin": "2027-01-31"
   },
   {
     "id": 17475,
@@ -1316,6 +1371,17 @@
     "surface": "dur",
     "pays": "AE",
     "ville": "Abu Dhabi",
+    "debut": "2027-02-01",
+    "fin": "2027-02-07"
+  },
+  {
+    "id": 22347,
+    "nom": "Open Occitanie",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "indoor",
+    "pays": "FR",
+    "ville": "Montpellier",
     "debut": "2027-02-01",
     "fin": "2027-02-07"
   },
@@ -1342,6 +1408,39 @@
     "fin": "2027-02-07"
   },
   {
+    "id": 22349,
+    "nom": "ABN AMRO Open",
+    "circuit": "atp",
+    "categorie": "500",
+    "surface": "indoor",
+    "pays": "NL",
+    "ville": "Rotterdam",
+    "debut": "2027-02-08",
+    "fin": "2027-02-14"
+  },
+  {
+    "id": 22350,
+    "nom": "Argentina Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "terre-battue",
+    "pays": "AR",
+    "ville": "Buenos Aires",
+    "debut": "2027-02-08",
+    "fin": "2027-02-14"
+  },
+  {
+    "id": 22348,
+    "nom": "Dallas Open",
+    "circuit": "atp",
+    "categorie": "500",
+    "surface": "indoor",
+    "pays": "US",
+    "ville": "Dallas",
+    "debut": "2027-02-08",
+    "fin": "2027-02-14"
+  },
+  {
     "id": 17480,
     "nom": "Qatar Ladies Open",
     "circuit": "wta",
@@ -1350,6 +1449,17 @@
     "pays": "QA",
     "ville": "Doha",
     "debut": "2027-02-08",
+    "fin": "2027-02-21"
+  },
+  {
+    "id": 22353,
+    "nom": "Delray Beach Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "dur",
+    "pays": "US",
+    "ville": "Delray Beach",
+    "debut": "2027-02-15",
     "fin": "2027-02-21"
   },
   {
@@ -1364,6 +1474,39 @@
     "fin": "2027-02-28"
   },
   {
+    "id": 22351,
+    "nom": "Qatar ExxonMobil Open",
+    "circuit": "atp",
+    "categorie": "500",
+    "surface": "dur",
+    "pays": "QA",
+    "ville": "Doha",
+    "debut": "2027-02-15",
+    "fin": "2027-02-21"
+  },
+  {
+    "id": 22352,
+    "nom": "Rio Open",
+    "circuit": "atp",
+    "categorie": "500",
+    "surface": "terre-battue",
+    "pays": "BR",
+    "ville": "Rio de Janeiro",
+    "debut": "2027-02-15",
+    "fin": "2027-02-21"
+  },
+  {
+    "id": 22354,
+    "nom": "Abierto Mexicano Telcel",
+    "circuit": "atp",
+    "categorie": "500",
+    "surface": "dur",
+    "pays": "MX",
+    "ville": "Acapulco",
+    "debut": "2027-02-22",
+    "fin": "2027-02-28"
+  },
+  {
     "id": 17483,
     "nom": "ATX Open",
     "circuit": "wta",
@@ -1371,6 +1514,28 @@
     "surface": "dur",
     "pays": "US",
     "ville": "Austin",
+    "debut": "2027-02-22",
+    "fin": "2027-02-28"
+  },
+  {
+    "id": 22356,
+    "nom": "BCI Seguros Chile Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "terre-battue",
+    "pays": "CL",
+    "ville": "Santiago",
+    "debut": "2027-02-22",
+    "fin": "2027-02-28"
+  },
+  {
+    "id": 22355,
+    "nom": "Dubai Duty Free Tennis Championships",
+    "circuit": "atp",
+    "categorie": "500",
+    "surface": "dur",
+    "pays": "AE",
+    "ville": "Dubai",
     "debut": "2027-02-22",
     "fin": "2027-02-28"
   },
@@ -1386,6 +1551,17 @@
     "fin": "2027-02-28"
   },
   {
+    "id": 22357,
+    "nom": "BNP Paribas Open",
+    "circuit": "atp",
+    "categorie": "1000",
+    "surface": "dur",
+    "pays": "US",
+    "ville": "Indian Wells",
+    "debut": "2027-03-01",
+    "fin": "2027-03-14"
+  },
+  {
     "id": 17484,
     "nom": "BNP Paribas Open",
     "circuit": "wta",
@@ -1395,6 +1571,17 @@
     "ville": "Indian Wells",
     "debut": "2027-03-01",
     "fin": "2027-03-14"
+  },
+  {
+    "id": 22358,
+    "nom": "Miami Open",
+    "circuit": "atp",
+    "categorie": "1000",
+    "surface": "dur",
+    "pays": "US",
+    "ville": "Miami",
+    "debut": "2027-03-15",
+    "fin": "2027-03-28"
   },
   {
     "id": 17485,
@@ -1430,6 +1617,50 @@
     "fin": "2027-04-04"
   },
   {
+    "id": 22361,
+    "nom": "Grand Prix Hassan II",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "terre-battue",
+    "pays": "MA",
+    "ville": "Marrakech",
+    "debut": "2027-03-29",
+    "fin": "2027-04-04"
+  },
+  {
+    "id": 22359,
+    "nom": "Tiriac Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "terre-battue",
+    "pays": "RO",
+    "ville": "Bucharest",
+    "debut": "2027-03-29",
+    "fin": "2027-04-04"
+  },
+  {
+    "id": 22360,
+    "nom": "US Men's Clay Court Championship",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "terre-battue",
+    "pays": "US",
+    "ville": "Houston",
+    "debut": "2027-03-29",
+    "fin": "2027-04-04"
+  },
+  {
+    "id": 22362,
+    "nom": "Monte-Carlo Rolex Masters",
+    "circuit": "atp",
+    "categorie": "1000",
+    "surface": "terre-battue",
+    "pays": "MC",
+    "ville": "Monte-Carlo",
+    "debut": "2027-04-05",
+    "fin": "2027-04-18"
+  },
+  {
     "id": 17488,
     "nom": "Upper Austria Ladies Linz",
     "circuit": "wta",
@@ -1439,6 +1670,28 @@
     "ville": "Linz",
     "debut": "2027-04-05",
     "fin": "2027-04-11"
+  },
+  {
+    "id": 22363,
+    "nom": "Barcelona Open Banc Sabadell",
+    "circuit": "atp",
+    "categorie": "500",
+    "surface": "terre-battue",
+    "pays": "ES",
+    "ville": "Barcelona",
+    "debut": "2027-04-12",
+    "fin": "2027-04-18"
+  },
+  {
+    "id": 22364,
+    "nom": "BMW Open",
+    "circuit": "atp",
+    "categorie": "500",
+    "surface": "terre-battue",
+    "pays": "DE",
+    "ville": "Munich",
+    "debut": "2027-04-12",
+    "fin": "2027-04-18"
   },
   {
     "id": 17490,
@@ -1463,6 +1716,17 @@
     "fin": "2027-04-18"
   },
   {
+    "id": 22365,
+    "nom": "Mutua Madrid Open",
+    "circuit": "atp",
+    "categorie": "1000",
+    "surface": "terre-battue",
+    "pays": "ES",
+    "ville": "Madrid",
+    "debut": "2027-04-19",
+    "fin": "2027-05-02"
+  },
+  {
     "id": 17491,
     "nom": "Mutua Madrid Open",
     "circuit": "wta",
@@ -1485,6 +1749,17 @@
     "fin": "2027-05-02"
   },
   {
+    "id": 22366,
+    "nom": "Internazionali BNL d'Italia",
+    "circuit": "atp",
+    "categorie": "1000",
+    "surface": "terre-battue",
+    "pays": "IT",
+    "ville": "Rome",
+    "debut": "2027-05-03",
+    "fin": "2027-05-16"
+  },
+  {
     "id": 17493,
     "nom": "Internazionali BNL d'Italia",
     "circuit": "wta",
@@ -1494,6 +1769,28 @@
     "ville": "Rome",
     "debut": "2027-05-03",
     "fin": "2027-05-16"
+  },
+  {
+    "id": 22368,
+    "nom": "Gonet Geneva Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "terre-battue",
+    "pays": "CH",
+    "ville": "Geneva",
+    "debut": "2027-05-17",
+    "fin": "2027-05-23"
+  },
+  {
+    "id": 22367,
+    "nom": "Hamburg Open",
+    "circuit": "atp",
+    "categorie": "500",
+    "surface": "terre-battue",
+    "pays": "DE",
+    "ville": "Hamburg",
+    "debut": "2027-05-17",
+    "fin": "2027-05-23"
   },
   {
     "id": 17494,
@@ -1507,6 +1804,17 @@
     "fin": "2027-05-23"
   },
   {
+    "id": 22369,
+    "nom": "French Open",
+    "circuit": "grand-chelem",
+    "categorie": null,
+    "surface": "terre-battue",
+    "pays": "FR",
+    "ville": "Paris",
+    "debut": "2027-05-24",
+    "fin": "2027-06-06"
+  },
+  {
     "id": 17495,
     "nom": "French Open",
     "circuit": "grand-chelem",
@@ -1516,6 +1824,28 @@
     "ville": "Paris",
     "debut": "2027-05-24",
     "fin": "2027-06-06"
+  },
+  {
+    "id": 22372,
+    "nom": "Boss Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "gazon",
+    "pays": "DE",
+    "ville": "Stuttgart",
+    "debut": "2027-06-07",
+    "fin": "2027-06-13"
+  },
+  {
+    "id": 22371,
+    "nom": "Libema Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "gazon",
+    "pays": "NL",
+    "ville": "'s-Hertogenbosch",
+    "debut": "2027-06-07",
+    "fin": "2027-06-13"
   },
   {
     "id": 17498,
@@ -1551,6 +1881,17 @@
     "fin": "2027-06-20"
   },
   {
+    "id": 22374,
+    "nom": "HSBC Championships",
+    "circuit": "atp",
+    "categorie": "500",
+    "surface": "gazon",
+    "pays": "GB",
+    "ville": "London",
+    "debut": "2027-06-14",
+    "fin": "2027-06-20"
+  },
+  {
     "id": 17500,
     "nom": "Lexus Nottingham Open",
     "circuit": "wta",
@@ -1558,6 +1899,17 @@
     "surface": "gazon",
     "pays": "GB",
     "ville": "Nottingham",
+    "debut": "2027-06-14",
+    "fin": "2027-06-20"
+  },
+  {
+    "id": 22373,
+    "nom": "Terra Wortmann Open",
+    "circuit": "atp",
+    "categorie": "500",
+    "surface": "gazon",
+    "pays": "DE",
+    "ville": "Halle",
     "debut": "2027-06-14",
     "fin": "2027-06-20"
   },
@@ -1573,6 +1925,17 @@
     "fin": "2027-06-27"
   },
   {
+    "id": 22376,
+    "nom": "Lexus Eastbourne Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "gazon",
+    "pays": "GB",
+    "ville": "Eastbourne",
+    "debut": "2027-06-21",
+    "fin": "2027-06-27"
+  },
+  {
     "id": 17502,
     "nom": "Lexus Eastbourne Open",
     "circuit": "wta",
@@ -1582,6 +1945,28 @@
     "ville": "Eastbourne",
     "debut": "2027-06-21",
     "fin": "2027-06-27"
+  },
+  {
+    "id": 22375,
+    "nom": "Mallorca Championships",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "gazon",
+    "pays": "ES",
+    "ville": "Mallorca",
+    "debut": "2027-06-21",
+    "fin": "2027-06-27"
+  },
+  {
+    "id": 22377,
+    "nom": "Wimbledon",
+    "circuit": "grand-chelem",
+    "categorie": null,
+    "surface": "gazon",
+    "pays": "GB",
+    "ville": "London",
+    "debut": "2027-06-28",
+    "fin": "2027-07-11"
   },
   {
     "id": 17503,
@@ -1606,6 +1991,17 @@
     "fin": "2027-07-18"
   },
   {
+    "id": 22380,
+    "nom": "EFG Swiss Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "terre-battue",
+    "pays": "CH",
+    "ville": "Gstaad",
+    "debut": "2027-07-12",
+    "fin": "2027-07-18"
+  },
+  {
     "id": 17505,
     "nom": "MSC Hamburg Ladies Open",
     "circuit": "wta",
@@ -1615,6 +2011,39 @@
     "ville": "Hamburg",
     "debut": "2027-07-12",
     "fin": "2027-07-18"
+  },
+  {
+    "id": 22379,
+    "nom": "Nordea Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "terre-battue",
+    "pays": "SE",
+    "ville": "Bastad",
+    "debut": "2027-07-12",
+    "fin": "2027-07-18"
+  },
+  {
+    "id": 22381,
+    "nom": "Plava Laguna Croatia Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "terre-battue",
+    "pays": "HR",
+    "ville": "Umag",
+    "debut": "2027-07-12",
+    "fin": "2027-07-18"
+  },
+  {
+    "id": 22382,
+    "nom": "Generali Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "terre-battue",
+    "pays": "AT",
+    "ville": "Kitzbuhel",
+    "debut": "2027-07-19",
+    "fin": "2027-07-25"
   },
   {
     "id": 17507,
@@ -1628,6 +2057,17 @@
     "fin": "2027-07-25"
   },
   {
+    "id": 22383,
+    "nom": "Millennium Estoril Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "terre-battue",
+    "pays": "PT",
+    "ville": "Estoril",
+    "debut": "2027-07-19",
+    "fin": "2027-07-25"
+  },
+  {
     "id": 17508,
     "nom": "UniCredit Iasi Open",
     "circuit": "wta",
@@ -1637,6 +2077,28 @@
     "ville": "Iasi",
     "debut": "2027-07-19",
     "fin": "2027-07-25"
+  },
+  {
+    "id": 22385,
+    "nom": "Mifel Tennis Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "dur",
+    "pays": "MX",
+    "ville": "Los Cabos",
+    "debut": "2027-07-26",
+    "fin": "2027-08-01"
+  },
+  {
+    "id": 22384,
+    "nom": "Mubadala DC Open",
+    "circuit": "atp",
+    "categorie": "500",
+    "surface": "dur",
+    "pays": "US",
+    "ville": "Washington",
+    "debut": "2027-07-26",
+    "fin": "2027-08-01"
   },
   {
     "id": 17509,
@@ -1661,6 +2123,17 @@
     "fin": "2027-08-01"
   },
   {
+    "id": 22386,
+    "nom": "National Bank Open",
+    "circuit": "atp",
+    "categorie": "1000",
+    "surface": "dur",
+    "pays": "CA",
+    "ville": "Toronto",
+    "debut": "2027-08-02",
+    "fin": "2027-08-15"
+  },
+  {
     "id": 17511,
     "nom": "Omnium Banque Nationale",
     "circuit": "wta",
@@ -1672,6 +2145,17 @@
     "fin": "2027-08-15"
   },
   {
+    "id": 22387,
+    "nom": "Cincinnati Open",
+    "circuit": "atp",
+    "categorie": "1000",
+    "surface": "dur",
+    "pays": "US",
+    "ville": "Cincinnati",
+    "debut": "2027-08-09",
+    "fin": "2027-08-22"
+  },
+  {
     "id": 17512,
     "nom": "Cincinnati Open",
     "circuit": "wta",
@@ -1679,8 +2163,8 @@
     "surface": "dur",
     "pays": "US",
     "ville": "Cincinnati",
-    "debut": "2027-08-16",
-    "fin": "2027-08-29"
+    "debut": "2027-08-09",
+    "fin": "2027-08-22"
   },
   {
     "id": 17513,
@@ -1692,6 +2176,28 @@
     "ville": "Monterrey",
     "debut": "2027-08-23",
     "fin": "2027-08-29"
+  },
+  {
+    "id": 22388,
+    "nom": "Winston-Salem Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "dur",
+    "pays": "US",
+    "ville": "Winston-Salem",
+    "debut": "2027-08-23",
+    "fin": "2027-08-29"
+  },
+  {
+    "id": 22389,
+    "nom": "U.S. Open",
+    "circuit": "grand-chelem",
+    "categorie": null,
+    "surface": "dur",
+    "pays": "US",
+    "ville": "New York",
+    "debut": "2027-08-30",
+    "fin": "2027-09-12"
   },
   {
     "id": 17514,
@@ -1727,6 +2233,28 @@
     "fin": "2027-09-19"
   },
   {
+    "id": 22391,
+    "nom": "Chengdu Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "dur",
+    "pays": "CN",
+    "ville": "Chengdu",
+    "debut": "2027-09-20",
+    "fin": "2027-09-26"
+  },
+  {
+    "id": 22392,
+    "nom": "Hangzhou Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "dur",
+    "pays": "CN",
+    "ville": "Hangzhou",
+    "debut": "2027-09-20",
+    "fin": "2027-09-26"
+  },
+  {
     "id": 17519,
     "nom": "Korea Open",
     "circuit": "wta",
@@ -1749,6 +2277,17 @@
     "fin": "2027-09-26"
   },
   {
+    "id": 22395,
+    "nom": "China Open",
+    "circuit": "atp",
+    "categorie": "500",
+    "surface": "dur",
+    "pays": "CN",
+    "ville": "Beijing",
+    "debut": "2027-09-27",
+    "fin": "2027-10-03"
+  },
+  {
     "id": 17520,
     "nom": "China Open",
     "circuit": "wta",
@@ -1760,6 +2299,28 @@
     "fin": "2027-10-10"
   },
   {
+    "id": 22394,
+    "nom": "Japan Open Tennis Championships",
+    "circuit": "atp",
+    "categorie": "500",
+    "surface": "dur",
+    "pays": "JP",
+    "ville": "Tokyo",
+    "debut": "2027-09-27",
+    "fin": "2027-10-03"
+  },
+  {
+    "id": 22396,
+    "nom": "Rolex Shanghai Masters",
+    "circuit": "atp",
+    "categorie": "1000",
+    "surface": "dur",
+    "pays": "CN",
+    "ville": "Shanghai",
+    "debut": "2027-10-04",
+    "fin": "2027-10-17"
+  },
+  {
     "id": 17521,
     "nom": "Wuhan Open",
     "circuit": "wta",
@@ -1768,6 +2329,39 @@
     "pays": "CN",
     "ville": "Wuhan",
     "debut": "2027-10-11",
+    "fin": "2027-10-24"
+  },
+  {
+    "id": 22397,
+    "nom": "Almaty Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "indoor",
+    "pays": "KZ",
+    "ville": "Almaty",
+    "debut": "2027-10-18",
+    "fin": "2027-10-24"
+  },
+  {
+    "id": 22398,
+    "nom": "Bybit Stockholm Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "indoor",
+    "pays": "SE",
+    "ville": "Stockholm",
+    "debut": "2027-10-18",
+    "fin": "2027-10-24"
+  },
+  {
+    "id": 22399,
+    "nom": "Grand Prix Auvergne-Rhone-Alpes",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "indoor",
+    "pays": "FR",
+    "ville": "Lyon",
+    "debut": "2027-10-18",
     "fin": "2027-10-24"
   },
   {
@@ -1793,6 +2387,17 @@
     "fin": "2027-10-24"
   },
   {
+    "id": 22401,
+    "nom": "Erste Bank Open",
+    "circuit": "atp",
+    "categorie": "500",
+    "surface": "indoor",
+    "pays": "AT",
+    "ville": "Vienna",
+    "debut": "2027-10-25",
+    "fin": "2027-10-31"
+  },
+  {
     "id": 17525,
     "nom": "Guangzhou Open",
     "circuit": "wta",
@@ -1800,6 +2405,17 @@
     "surface": "dur",
     "pays": "CN",
     "ville": "Guangzhou",
+    "debut": "2027-10-25",
+    "fin": "2027-10-31"
+  },
+  {
+    "id": 22400,
+    "nom": "Swiss Indoors Basel",
+    "circuit": "atp",
+    "categorie": "500",
+    "surface": "indoor",
+    "pays": "CH",
+    "ville": "Basel",
     "debut": "2027-10-25",
     "fin": "2027-10-31"
   },
@@ -1835,6 +2451,28 @@
     "ville": "Manila",
     "debut": "2027-11-01",
     "fin": "2027-11-07"
+  },
+  {
+    "id": 22402,
+    "nom": "Rolex Paris Masters",
+    "circuit": "atp",
+    "categorie": "1000",
+    "surface": "indoor",
+    "pays": "FR",
+    "ville": "Paris",
+    "debut": "2027-11-01",
+    "fin": "2027-11-14"
+  },
+  {
+    "id": 22403,
+    "nom": "European Open",
+    "circuit": "atp",
+    "categorie": "250",
+    "surface": "indoor",
+    "pays": "BE",
+    "ville": "Brussels",
+    "debut": "2027-11-08",
+    "fin": "2027-11-14"
   },
   {
     "id": 17528,
