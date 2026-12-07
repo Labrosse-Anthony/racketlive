@@ -1254,6 +1254,17 @@
     "fin": "2026-11-15"
   },
   {
+    "id": 22333,
+    "nom": "Next Gen ATP Finals",
+    "circuit": "atp",
+    "categorie": null,
+    "surface": "indoor",
+    "pays": "IT",
+    "ville": "Reggio Calabria",
+    "debut": "2026-12-07",
+    "fin": "2026-12-13"
+  },
+  {
     "id": 17472,
     "nom": "ASB Classic",
     "circuit": "wta",

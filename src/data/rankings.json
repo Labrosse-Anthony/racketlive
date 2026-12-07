@@ -1,5 +1,5 @@
 {
-  "misAJour": "2026-12-06T15:13:07.851Z",
+  "misAJour": "2026-12-07T18:25:08.929Z",
   "atp": [
     {
       "id": 24008,
@@ -784,7 +784,7 @@
       "id": 43323,
       "nom": "Maja Chwalinska",
       "pays": "PL",
-      "points": 3001,
+      "points": 2987,
       "evolution": null
     },
     {
@@ -1012,13 +1012,6 @@
       "evolution": null
     },
     {
-      "id": 45072,
-      "nom": "Kamilla Rakhimova",
-      "pays": "UZ",
-      "points": 1164,
-      "evolution": null
-    },
-    {
       "id": 48254,
       "nom": "Hailey Baptiste",
       "pays": "US",
@@ -1054,6 +1047,13 @@
       "evolution": null
     },
     {
+      "id": 66591,
+      "nom": "Sonay Kartal",
+      "pays": "GB",
+      "points": 1124,
+      "evolution": null
+    },
+    {
       "id": 17155,
       "nom": "Magdalena Frech",
       "pays": "PL",
@@ -1065,13 +1065,6 @@
       "nom": "Karolina Pliskova",
       "pays": "CZ",
       "points": 1105,
-      "evolution": null
-    },
-    {
-      "id": 66591,
-      "nom": "Sonay Kartal",
-      "pays": "GB",
-      "points": 1097,
       "evolution": null
     },
     {
@@ -1117,6 +1110,13 @@
       "evolution": null
     },
     {
+      "id": 45072,
+      "nom": "Kamilla Rakhimova",
+      "pays": "UZ",
+      "points": 1059,
+      "evolution": null
+    },
+    {
       "id": 60341,
       "nom": "Janice Tjen",
       "pays": "ID",
@@ -1154,13 +1154,6 @@
     {
       "id": 4110,
       "nom": "Tatjana Maria",
-      "pays": "DE",
-      "points": 996,
-      "evolution": null
-    },
-    {
-      "id": 14694,
-      "nom": "Tamara Korpatsch",
       "pays": "DE",
       "points": 996,
       "evolution": null
@@ -1208,6 +1201,13 @@
       "evolution": null
     },
     {
+      "id": 14694,
+      "nom": "Tamara Korpatsch",
+      "pays": "DE",
+      "points": 930,
+      "evolution": null
+    },
+    {
       "id": 17503,
       "nom": "Daria Kasatkina",
       "pays": "AU",
@@ -1233,13 +1233,6 @@
       "nom": "Bianca Vanessa Andreescu",
       "pays": "CA",
       "points": 900,
-      "evolution": null
-    },
-    {
-      "id": 65417,
-      "nom": "Antonia Ruzic",
-      "pays": "HR",
-      "points": 898,
       "evolution": null
     },
     {
@@ -1285,6 +1278,13 @@
       "evolution": null
     },
     {
+      "id": 65417,
+      "nom": "Antonia Ruzic",
+      "pays": "HR",
+      "points": 867,
+      "evolution": null
+    },
+    {
       "id": 52646,
       "nom": "Alina Charaeva",
       "pays": "AM",
@@ -1292,16 +1292,16 @@
       "evolution": null
     },
     {
-      "id": 14609,
-      "nom": "Harriet Dart",
-      "pays": "GB",
-      "points": 854,
-      "evolution": null
-    },
-    {
       "id": 73274,
       "nom": "Tereza Valentova",
       "pays": "CZ",
+      "points": 853,
+      "evolution": null
+    },
+    {
+      "id": 14609,
+      "nom": "Harriet Dart",
+      "pays": "GB",
       "points": 853,
       "evolution": null
     },
@@ -1362,17 +1362,17 @@
       "evolution": null
     },
     {
-      "id": 16664,
-      "nom": "Fiona Ferro",
-      "pays": "FR",
-      "points": 795,
+      "id": 4263,
+      "nom": "Shuai Zhang",
+      "pays": "CN",
+      "points": 791,
       "evolution": null
     },
     {
-      "id": 73203,
-      "nom": "Petra Marcinko",
-      "pays": "HR",
-      "points": 785,
+      "id": 16664,
+      "nom": "Fiona Ferro",
+      "pays": "FR",
+      "points": 782,
       "evolution": null
     },
     {
