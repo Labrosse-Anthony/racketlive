@@ -36,43 +36,5 @@
       "pays": "US",
       "classe": false
     }
-  },
-  {
-    "id": "3659906",
-    "date": "2026-12-09",
-    "tournoiId": 22333,
-    "tournoi": "Next Gen ATP Finals",
-    "tour": "Phase de poules",
-    "joueur1": {
-      "id": 93550,
-      "nom": "Rei Sakamoto",
-      "pays": "JP",
-      "classe": false
-    },
-    "joueur2": {
-      "id": 94531,
-      "nom": "Jan Kumstat",
-      "pays": "CZ",
-      "classe": false
-    }
-  },
-  {
-    "id": "3659916",
-    "date": "2026-12-09",
-    "tournoiId": 22333,
-    "tournoi": "Next Gen ATP Finals",
-    "tour": "Phase de poules",
-    "joueur1": {
-      "id": 111498,
-      "nom": "Moise Kouame",
-      "pays": "FR",
-      "classe": false
-    },
-    "joueur2": {
-      "id": 111954,
-      "nom": "Pierluigi Basile",
-      "pays": "IT",
-      "classe": false
-    }
   }
 ]
