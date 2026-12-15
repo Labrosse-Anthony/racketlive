@@ -1,5 +1,5 @@
 {
-  "misAJour": "2026-12-13T20:53:15.395Z",
+  "misAJour": "2026-12-15T00:28:20.474Z",
   "atp": [
     {
       "id": 24008,
@@ -1005,13 +1005,6 @@
       "evolution": null
     },
     {
-      "id": 24344,
-      "nom": "Cristina Bucsa",
-      "pays": "ES",
-      "points": 1176,
-      "evolution": null
-    },
-    {
       "id": 48254,
       "nom": "Hailey Baptiste",
       "pays": "US",
@@ -1033,6 +1026,13 @@
       "evolution": null
     },
     {
+      "id": 24344,
+      "nom": "Cristina Bucsa",
+      "pays": "ES",
+      "points": 1137,
+      "evolution": null
+    },
+    {
       "id": 13267,
       "nom": "Barbora Krejcikova",
       "pays": "CZ",
@@ -1047,17 +1047,17 @@
       "evolution": null
     },
     {
-      "id": 66591,
-      "nom": "Sonay Kartal",
-      "pays": "GB",
-      "points": 1124,
-      "evolution": null
-    },
-    {
       "id": 17155,
       "nom": "Magdalena Frech",
       "pays": "PL",
       "points": 1110,
+      "evolution": null
+    },
+    {
+      "id": 66591,
+      "nom": "Sonay Kartal",
+      "pays": "GB",
+      "points": 1109,
       "evolution": null
     },
     {
@@ -1079,13 +1079,6 @@
       "nom": "Yuliia Starodubtseva",
       "pays": "UA",
       "points": 1090,
-      "evolution": null
-    },
-    {
-      "id": 16043,
-      "nom": "Anhelina Kalinina",
-      "pays": "UA",
-      "points": 1087,
       "evolution": null
     },
     {
@@ -1156,6 +1149,13 @@
       "nom": "Tatjana Maria",
       "pays": "DE",
       "points": 996,
+      "evolution": null
+    },
+    {
+      "id": 16043,
+      "nom": "Anhelina Kalinina",
+      "pays": "UA",
+      "points": 992,
       "evolution": null
     },
     {
@@ -1278,17 +1278,17 @@
       "evolution": null
     },
     {
-      "id": 65417,
-      "nom": "Antonia Ruzic",
-      "pays": "HR",
-      "points": 867,
-      "evolution": null
-    },
-    {
       "id": 52646,
       "nom": "Alina Charaeva",
       "pays": "AM",
       "points": 859,
+      "evolution": null
+    },
+    {
+      "id": 65417,
+      "nom": "Antonia Ruzic",
+      "pays": "HR",
+      "points": 855,
       "evolution": null
     },
     {
@@ -1369,13 +1369,6 @@
       "evolution": null
     },
     {
-      "id": 16664,
-      "nom": "Fiona Ferro",
-      "pays": "FR",
-      "points": 782,
-      "evolution": null
-    },
-    {
       "id": 38210,
       "nom": "Francesca Jones",
       "pays": "GB",
@@ -1401,6 +1394,13 @@
       "nom": "Dayana Yastremska",
       "pays": "UA",
       "points": 770,
+      "evolution": null
+    },
+    {
+      "id": 57090,
+      "nom": "Jessica Bouzas Maneiro",
+      "pays": "ES",
+      "points": 769,
       "evolution": null
     }
   ]
