@@ -1,5 +1,5 @@
 {
-  "misAJour": "2026-12-20T11:37:18.424Z",
+  "misAJour": "2026-12-21T14:12:25.665Z",
   "atp": [
     {
       "id": 24008,
@@ -914,17 +914,17 @@
       "evolution": null
     },
     {
+      "id": 14054,
+      "nom": "Ekaterina Alexandrova",
+      "pays": "RU",
+      "points": 1706,
+      "evolution": null
+    },
+    {
       "id": 45866,
       "nom": "Ann Li",
       "pays": "US",
       "points": 1681,
-      "evolution": null
-    },
-    {
-      "id": 14054,
-      "nom": "Ekaterina Alexandrova",
-      "pays": "RU",
-      "points": 1641,
       "evolution": null
     },
     {
@@ -1180,17 +1180,17 @@
       "evolution": null
     },
     {
+      "id": 60792,
+      "nom": "Maria Timofeeva",
+      "pays": "UZ",
+      "points": 938,
+      "evolution": null
+    },
+    {
       "id": 77673,
       "nom": "Kaitlin Quevedo",
       "pays": "ES",
       "points": 937,
-      "evolution": null
-    },
-    {
-      "id": 60792,
-      "nom": "Maria Timofeeva",
-      "pays": "UZ",
-      "points": 932,
       "evolution": null
     },
     {
@@ -1341,6 +1341,13 @@
       "evolution": null
     },
     {
+      "id": 4263,
+      "nom": "Shuai Zhang",
+      "pays": "CN",
+      "points": 815,
+      "evolution": null
+    },
+    {
       "id": 50943,
       "nom": "Sinja Kraus",
       "pays": "AT",
@@ -1359,13 +1366,6 @@
       "nom": "Taylah Preston",
       "pays": "AU",
       "points": 808,
-      "evolution": null
-    },
-    {
-      "id": 4263,
-      "nom": "Shuai Zhang",
-      "pays": "CN",
-      "points": 791,
       "evolution": null
     },
     {
