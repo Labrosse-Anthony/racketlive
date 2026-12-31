@@ -1,1 +1,230 @@
-[]
+[
+  {
+    "id": "3182087",
+    "date": "2027-01-01",
+    "tournoiId": 17471,
+    "tournoi": "Brisbane International",
+    "tour": "Qualifications",
+    "joueur1": {
+      "id": 4263,
+      "nom": "Shuai Zhang",
+      "pays": "CN",
+      "classe": true
+    },
+    "joueur2": {
+      "id": 12722,
+      "nom": "Storm Hunter",
+      "pays": "AU",
+      "classe": false
+    }
+  },
+  {
+    "id": "3182090",
+    "date": "2027-01-01",
+    "tournoiId": 17471,
+    "tournoi": "Brisbane International",
+    "tour": "Qualifications",
+    "joueur1": {
+      "id": 17021,
+      "nom": "Jil Teichmann",
+      "pays": "CH",
+      "classe": false
+    },
+    "joueur2": {
+      "id": 11066,
+      "nom": "Katarzyna Kawa",
+      "pays": "PL",
+      "classe": false
+    }
+  },
+  {
+    "id": "3182095",
+    "date": "2027-01-01",
+    "tournoiId": 17471,
+    "tournoi": "Brisbane International",
+    "tour": "Qualifications",
+    "joueur1": {
+      "id": 60792,
+      "nom": "Maria Timofeeva",
+      "pays": "UZ",
+      "classe": true
+    },
+    "joueur2": {
+      "id": 87188,
+      "nom": "Teodora Kostovic",
+      "pays": "RS",
+      "classe": false
+    }
+  },
+  {
+    "id": "3182098",
+    "date": "2027-01-01",
+    "tournoiId": 17471,
+    "tournoi": "Brisbane International",
+    "tour": "Qualifications",
+    "joueur1": {
+      "id": 84843,
+      "nom": "I Wen Wan",
+      "pays": "TW",
+      "classe": false
+    },
+    "joueur2": {
+      "id": 82044,
+      "nom": "Elizara Yaneva",
+      "pays": "BG",
+      "classe": false
+    }
+  },
+  {
+    "id": "3182092",
+    "date": "2027-01-01",
+    "tournoiId": 17471,
+    "tournoi": "Brisbane International",
+    "tour": "Qualifications",
+    "joueur1": {
+      "id": 51696,
+      "nom": "Oleksandra Oliynykova",
+      "pays": "UA",
+      "classe": true
+    },
+    "joueur2": {
+      "id": 43865,
+      "nom": "Olivia Gadecki",
+      "pays": "AU",
+      "classe": false
+    }
+  },
+  {
+    "id": "3182094",
+    "date": "2027-01-01",
+    "tournoiId": 17471,
+    "tournoi": "Brisbane International",
+    "tour": "Qualifications",
+    "joueur1": {
+      "id": 60791,
+      "nom": "Polina Kudermetova",
+      "pays": "UZ",
+      "classe": true
+    },
+    "joueur2": {
+      "id": 17062,
+      "nom": "Rebecca Sramkova",
+      "pays": "SK",
+      "classe": false
+    }
+  },
+  {
+    "id": "3182096",
+    "date": "2027-01-01",
+    "tournoiId": 17471,
+    "tournoi": "Brisbane International",
+    "tour": "Qualifications",
+    "joueur1": {
+      "id": 67801,
+      "nom": "Anastasiia Sobolieva",
+      "pays": "UA",
+      "classe": false
+    },
+    "joueur2": {
+      "id": 59575,
+      "nom": "Noma Akugue Noha",
+      "pays": "DE",
+      "classe": false
+    }
+  },
+  {
+    "id": "3182097",
+    "date": "2027-01-01",
+    "tournoiId": 17471,
+    "tournoi": "Brisbane International",
+    "tour": "Qualifications",
+    "joueur1": {
+      "id": 82042,
+      "nom": "Tahlia Kokkinis",
+      "pays": "AU",
+      "classe": false
+    },
+    "joueur2": {
+      "id": 27032,
+      "nom": "Lucia Bronzetti",
+      "pays": "IT",
+      "classe": false
+    }
+  },
+  {
+    "id": "3182088",
+    "date": "2027-01-01",
+    "tournoiId": 17471,
+    "tournoi": "Brisbane International",
+    "tour": "Qualifications",
+    "joueur1": {
+      "id": 12842,
+      "nom": "Aliaksandra Sasnovich",
+      "pays": "BY",
+      "classe": true
+    },
+    "joueur2": {
+      "id": 25513,
+      "nom": "Maddison Inglis",
+      "pays": "AU",
+      "classe": false
+    }
+  },
+  {
+    "id": "3182089",
+    "date": "2027-01-01",
+    "tournoiId": 17471,
+    "tournoi": "Brisbane International",
+    "tour": "Qualifications",
+    "joueur1": {
+      "id": 16971,
+      "nom": "Lizette Cabrera",
+      "pays": "AU",
+      "classe": false
+    },
+    "joueur2": {
+      "id": 96680,
+      "nom": "Kristina Liutova",
+      "pays": "RU",
+      "classe": false
+    }
+  },
+  {
+    "id": "3182091",
+    "date": "2027-01-01",
+    "tournoiId": 17471,
+    "tournoi": "Brisbane International",
+    "tour": "Qualifications",
+    "joueur1": {
+      "id": 33355,
+      "nom": "Jodie Anna Burrage",
+      "pays": "GB",
+      "classe": false
+    },
+    "joueur2": {
+      "id": 30510,
+      "nom": "Kayla Day",
+      "pays": "US",
+      "classe": false
+    }
+  },
+  {
+    "id": "3182093",
+    "date": "2027-01-01",
+    "tournoiId": 17471,
+    "tournoi": "Brisbane International",
+    "tour": "Qualifications",
+    "joueur1": {
+      "id": 52660,
+      "nom": "Anastasia Zakharova",
+      "pays": "RU",
+      "classe": true
+    },
+    "joueur2": {
+      "id": 6651,
+      "nom": "Irina-Camelia Begu",
+      "pays": "RO",
+      "classe": false
+    }
+  }
+]
